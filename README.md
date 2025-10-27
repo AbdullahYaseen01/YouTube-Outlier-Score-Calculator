@@ -1,5 +1,9 @@
 # YouTube Outlier Score Calculator
 
+[![GitHub stars](https://img.shields.io/github/stars/AbdullahYaseen01/YouTube-Outlier-Score-Calculator)](https://github.com/AbdullahYaseen01/YouTube-Outlier-Score-Calculator/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/AbdullahYaseen01/YouTube-Outlier-Score-Calculator)](https://github.com/AbdullahYaseen01/YouTube-Outlier-Score-Calculator/network/members)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A Chrome extension that analyzes videos on YouTube channel pages and displays outlier scores for each video. The outlier score indicates how a video's view count compares to the median of its neighboring videos (5 before and 5 after).
 
 ## Features
@@ -107,7 +111,23 @@ npm run dev
 npm run build
 ```
 
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
 ## License
 
-MIT License
+MIT License - see LICENSE file for details
+
+## Author
+
+**Abdullah Yaseen**
+
+- GitHub: [@AbdullahYaseen01](https://github.com/AbdullahYaseen01)
+- Repository: [YouTube-Outlier-Score-Calculator](https://github.com/AbdullahYaseen01/YouTube-Outlier-Score-Calculator)
+
+## Acknowledgments
+
+- Built with React, TypeScript, and Vite
+- Chrome Extensions Manifest V3
 
