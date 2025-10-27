@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Outlier Filter</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 16px;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    h3 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0;
+      border: none;
+      border-radius: 6px;
+      background: #065fd4;
+      color: white;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #0851c3;
+    }
+    button:active {
+      background: #0752b6;
+    }
+    #reset {
+      background: #f44336;
+      margin-top: 12px;
+    }
+    #reset:hover {
+      background: #e53935;
+    }
+  </style>
+</head>
+<body>
+  <h3>Filter Outlier Videos</h3>
+  <button id="filter2x">Show videos &gt;2x median</button>
+  <button id="filter5x">Show videos &gt;5x median</button>
+  <button id="filter10x">Show videos &gt;10x median</button>
+  <button id="reset">Reset Filter</button>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
+
